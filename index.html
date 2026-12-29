@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K. Santhosh | BCA Student Portfolio</title>
+<meta name="claude:search" content="An interactive personal portfolio website of a BCA student, with a video-editor style timeline, a learning journey, C and C++ skill cards, a certificate and contact cards. Dark navy, purple and blue design.">
+<meta name="description" content="Portfolio of K. Santhosh, BCA student at VET Institute of Arts and Science College, Erode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b24'/%3E%3Cpath d='M11 8l14 8-14 8z' fill='%232f7bff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<div class="loader" id="loader" role="status" aria-label="Loading">
+  <div class="loader-box">
+    <p class="loader-file">santhosh.cpp</p>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <p class="loader-status"><span id="loaderText">Compiling</span> <b id="loaderPct">0%</b></p>
+  </div>
+</div>
+
+<a class="skip" href="#about">Skip to content</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a href="#home" class="brand" data-jump><span class="brand-mark" aria-hidden="true">▶</span> K. Santhosh</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#about" data-jump>About</a>
+    <a href="#journey" data-jump>Journey</a>
+    <a href="#skills" data-jump>Skills</a>
+    <a href="#creative" data-jump>Creative</a>
+    <a href="#achievements" data-jump>Achievements</a>
+    <a href="#contact" data-jump>Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero chapter" id="home" data-name="Intro">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="hero-copy">
+      <h1 aria-label="Hello, I'm K. Santhosh">
+        <span class="hello" data-split>Hello, I'm</span>
+        <span class="name" data-split>K. Santhosh</span>
+      </h1>
+      <p class="role">BCA student. I write code in <b>C and C++</b> and edit videos in <b>CapCut</b>.</p>
+      <div class="actions">
+        <a class="btn primary magnetic" href="#about" data-smooth>Play my story</a>
+        <a class="btn magnetic" href="#contact" data-jump>Contact me</a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#about" data-smooth aria-label="Scroll to About me">
+      <span class="mouse"><i></i></span> Scroll to play
+    </a>
+  </section>
+
+  <section class="chapter about" id="about" data-name="About">
+    <div class="wrap about-grid">
+      <div class="portrait tilt" data-speed="0.08">
+        <div class="orbit o1"><span>C</span></div>
+        <div class="orbit o2"><span>C++</span></div>
+        <div class="portrait-frame">
+          <img src="assets/profile.jpg" width="640" height="768" alt="Portrait of K. Santhosh in a suit and tie">
+        </div>
+      </div>
+      <div>
+        <h2 class="cut">About me</h2>
+        <p class="lead">I am a BCA student passionate about computer applications, programming and technology. Outside class I enjoy video editing and making content.</p>
+        <dl class="edu glass">
+          <div><dt>Degree</dt><dd>BCA – Bachelor of Computer Applications</dd></div>
+          <div><dt>College</dt><dd>VET Institute of Arts and Science College, Erode</dd></div>
+        </dl>
+        <div class="path">
+          <div class="path-tabs" role="tablist" aria-label="My timeline">
+            <button role="tab" id="t0" aria-controls="pathText" aria-selected="true">Joined BCA</button>
+            <button role="tab" id="t1" aria-controls="pathText" aria-selected="false" tabindex="-1">C</button>
+            <button role="tab" id="t2" aria-controls="pathText" aria-selected="false" tabindex="-1">C++</button>
+            <button role="tab" id="t3" aria-controls="pathText" aria-selected="false" tabindex="-1">Next</button>
+          </div>
+          <p id="pathText" role="tabpanel" aria-labelledby="t0" aria-live="polite">I began my Bachelor of Computer Applications at VET Institute of Arts and Science College, Erode.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter journey" id="journey" data-name="Journey">
+    <div class="pin">
+      <div class="journey-head wrap">
+        <h2 class="cut">My learning journey</h2>
+        <p>Three years, three reels. The first has footage; the other two are still to be shot.</p>
+      </div>
+      <ol class="reel" id="reel">
+        <li class="year done">
+          <span class="stamp">Learned</span>
+          <h3>First year</h3>
+          <p>Programming fundamentals with <b>C</b>, then object-oriented thinking with <b>C++</b>.</p>
+          <ul class="chips"><li>C</li><li>C++</li></ul>
+        </li>
+        <li class="year next">
+          <span class="stamp">Upcoming</span>
+          <h3>Second year</h3>
+          <p>The next part of my BCA learning journey. I will add the subjects and tools here as I learn them.</p>
+          <ul class="chips"><li>To be recorded</li></ul>
+        </li>
+        <li class="year future">
+          <span class="stamp">Future</span>
+          <h3>Third year</h3>
+          <p>My final year is still ahead. My aim is to keep building on what I learn and turn it into real projects.</p>
+          <ul class="chips"><li>To be recorded</li></ul>
+        </li>
+      </ol>
+      <div class="reel-progress" aria-hidden="true"><i id="reelBar"></i></div>
+    </div>
+  </section>
+
+  <section class="chapter skills" id="skills" data-name="Skills">
+    <div class="wrap">
+      <h2 class="cut">Technical skills</h2>
+      <p class="lead">Turn a card over to see a small program, then run it.</p>
+      <div class="skill-grid">
+        <article class="flip tilt">
+          <div class="flip-inner">
+            <div class="face front glass">
+              <span class="glyph" aria-hidden="true">C</span>
+              <h3>C programming</h3>
+              <p>Variables, conditions, loops, functions, arrays and pointers form the base of how I think about programs.</p>
+              <button type="button" class="btn flip-btn">See the code</button>
+            </div>
+            <div class="face back glass" inert>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    for (int i = 1; i &lt;= 3; i++)
+        printf("Learning C %d\n", i);
+    return 0;
+}</code></pre>
+              <output class="term" data-out="Learning C 1|Learning C 2|Learning C 3" aria-live="polite">Output appears here</output>
+              <div class="actions"><button type="button" class="btn primary run">Run</button><button type="button" class="btn flip-btn">Turn back</button></div>
+            </div>
+          </div>
+        </article>
+        <article class="flip tilt">
+          <div class="flip-inner">
+            <div class="face front glass">
+              <span class="glyph" aria-hidden="true">C++</span>
+              <h3>C++ programming</h3>
+              <p>Classes and objects let me group data with the actions that belong to it.</p>
+              <button type="button" class="btn flip-btn">See the code</button>
+            </div>
+            <div class="face back glass" inert>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+class Student {
+public:
+    void greet() {
+        cout &lt;&lt; "I am Santhosh\n";
+    }
+};
+
+int main() {
+    Student s;
+    s.greet();
+}</code></pre>
+              <output class="term" data-out="I am Santhosh" aria-live="polite">Output appears here</output>
+              <div class="actions"><button type="button" class="btn primary run">Run</button><button type="button" class="btn flip-btn">Turn back</button></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note">Run plays back each program's expected output. It is a demonstration, not a compiler.</p>
+    </div>
+  </section>
+
+  <section class="chapter creative" id="creative" data-name="Creative">
+    <div class="wrap">
+      <h2 class="cut">My creative side</h2>
+      <p class="lead">A secondary interest beside computing: editing video and making content.</p>
+
+      <div class="bench glass">
+        <div class="bench-view">
+          <canvas id="bench" width="800" height="450" aria-label="Animated night scene used to demonstrate editing effects" role="img"></canvas>
+        </div>
+        <div class="bench-controls">
+          <h3>Try an edit</h3>
+          <p>A small demo made for this site. Change the look and speed of the clip.</p>
+          <div class="looks" role="group" aria-label="Colour look">
+            <button type="button" data-look="none" aria-pressed="true">Original</button>
+            <button type="button" data-look="hue-rotate(70deg) saturate(1.8)" aria-pressed="false">Neon</button>
+            <button type="button" data-look="sepia(.7) saturate(1.6) hue-rotate(-15deg)" aria-pressed="false">Warm</button>
+            <button type="button" data-look="grayscale(1) contrast(1.25)" aria-pressed="false">Mono</button>
+          </div>
+          <label for="speed">Speed <output id="speedOut">1.0×</output></label>
+          <input id="speed" type="range" min="0.25" max="3" step="0.25" value="1">
+          <button type="button" class="btn" id="playBtn">Pause clip</button>
+        </div>
+      </div>
+
+      <div class="work-grid">
+        <article class="work tilt glass">
+          <div class="art art-capcut" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+          <h3>Editing with CapCut</h3>
+          <p>Cutting clips, adding text, music and transitions.</p>
+        </article>
+        <article class="work tilt glass">
+          <div class="art art-pr" aria-hidden="true"><span>Pr</span></div>
+          <h3>Adobe Premiere Pro</h3>
+          <p>Basic level. I am getting comfortable with timeline editing.</p>
+        </article>
+        <article class="work tilt glass">
+          <div class="art art-reel" aria-hidden="true"><div class="phone"><span class="heart">♥</span></div></div>
+          <h3>Instagram Reels and content</h3>
+          <p>Making short vertical videos and content for Instagram.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter achievements" id="achievements" data-name="Awards">
+    <div class="wrap">
+      <h2 class="cut">Achievements</h2>
+      <div class="counters">
+        <div><strong data-count="2">2</strong><span>programming languages learned</span></div>
+        <div><strong data-count="2">2</strong><span>video editing tools used</span></div>
+        <div><strong data-count="3">3</strong><span>years in the BCA programme</span></div>
+        <div><strong data-count="1">1</strong><span>course certificate earned</span></div>
+      </div>
+      <div class="insta glass">
+        <div class="insta-icon" aria-hidden="true"><i></i></div>
+        <div>
+          <h3>Instagram page management</h3>
+          <p>I have hands-on experience managing an Instagram page, including creating Reels and other content for it.</p>
+        </div>
+      </div>
+      <h3 class="cert-title">Certificates</h3>
+      <p>Tap my certificate to view it full size.</p>
+      <div class="certs">
+        <button type="button" class="cert earned" id="certOpen" aria-haspopup="dialog">
+          <img src="assets/certificate-cpp.jpg" alt="">
+          <b>Introduction to C plus plus</b>
+          <small>Simplilearn SkillUp, 16 August 2026</small>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter contact" id="contact" data-name="Contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 class="cut">Let's connect</h2>
+        <p class="lead">Questions, college work or a video to edit? Email or call me.</p>
+        <address class="id-card glass tilt">
+          <strong>K. Santhosh</strong>
+          BCA – Bachelor of Computer Applications<br>
+          VET Institute of Arts and Science College, Erode
+        </address>
+      </div>
+      <div class="contact-cards">
+        <div class="contact-card glass">
+          <h3>Email</h3>
+          <a class="value" href="mailto:karnasanthosh889@gmail.com">karnasanthosh889@gmail.com</a>
+          <div class="actions">
+            <a class="btn primary" href="mailto:karnasanthosh889@gmail.com">Send email</a>
+            <button type="button" class="btn" data-copy="karnasanthosh889@gmail.com" data-what="Email">Copy email</button>
+          </div>
+        </div>
+        <div class="contact-card glass">
+          <h3>Phone</h3>
+          <a class="value" href="tel:+918126799012">+91 8126799012</a>
+          <div class="actions">
+            <a class="btn primary" href="tel:+918126799012">Call now</a>
+            <button type="button" class="btn" data-copy="+918126799012" data-what="Phone number">Copy number</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <p class="outro" aria-hidden="true">To be continued</p>
+      <div class="foot-row wrap">
+        <p>© <span id="year">2026</span> K. Santhosh. Built with HTML, CSS and JavaScript.</p>
+        <a href="#home" data-jump>Replay from the start</a>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<nav class="dock" aria-label="Chapter timeline">
+  <output class="timecode" id="timecode" aria-hidden="true">00:00</output>
+  <div class="track" id="track"><i class="playhead" id="playhead" aria-hidden="true"></i></div>
+</nav>
+
+<dialog class="cert-view" id="certView" aria-label="C plus plus course certificate">
+  <img src="assets/certificate-cpp.jpg" alt="Certificate of completion: Santhosh K, Introduction to C plus plus, Simplilearn SkillUp, 16 August 2026, certificate code 10608154">
+  <form method="dialog"><button class="btn primary">Close</button></form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
